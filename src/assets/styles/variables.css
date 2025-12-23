@@ -1,0 +1,6 @@
+/* Design tokens */
+:root {
+  --color-primary: #007bff;
+  --color-secondary: #6c757d;
+  --font-base: 'Inter', system-ui, sans-serif;
+}
