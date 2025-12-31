@@ -1,15 +1,15 @@
-import React from 'react';
-import './index.css';
-import Header from './components/Header';
+import { useState } from 'react'
 
-const App = () => {
+import './App.css'
+import NavBar from './pages/admin/NavBar.jsx'
+
+function App() {
+  
   return (
     <div>
-      <Header />
-      <h1>Welcome to My React Vite App</h1>
-      <p>This is a simple application built with React and Vite.</p>
+      <NavBar/>
     </div>
-  );
-};
+  )
+}
 
-export default App;
+export default App
