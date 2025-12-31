@@ -1,14 +1,23 @@
 import React from 'react';
 import './index.css';
 import Header from './components/Header';
+import Interface from './pages/guest/Interface';
+import Servicess from './pages/guest/Servicess';
+import Whyus from './pages/guest/Whyus';
+import HowItWorks from './pages/guest/HowItWorks';
+import Footerr from './pages/guest/Footerr';
+import Aboutus from './pages/guest/Aboutus';
 
 const App = () => {
   return (
-    <div>
-      <Header />
-      <h1>Welcome to My React Vite App</h1>
-      <p>This is a simple application built with React and Vite.</p>
-    </div>
+    <>
+      <Interface/>
+      <Servicess/>
+      <Whyus/>
+      <HowItWorks/>
+      <Aboutus/>
+      <Footerr/>
+      </>
   );
 };
 
