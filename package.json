@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev":"D\\hire_a_maid_fe\\node_modules\\.bin\\vite",
+    "dev":"vite",
     "build": "vite build",
     "serve": "vite preview"
   },
