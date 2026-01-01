@@ -1,0 +1,196 @@
+/* ===============================
+   GENERAL
+================================ */
+body {
+  background-color: #f8f9fa;
+}
+ 
+h2 {
+  letter-spacing: 0.5px;
+}
+ 
+/* ===============================
+   SERVICE CARDS
+================================ */
+.service-card {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #ffffff;
+}
+ 
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+ 
+/* Service Image */
+.service-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+ 
+/* Card body */
+.service-card .card-body {
+  padding: 16px;
+}
+ 
+.service-card h5 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+ 
+/* Book button */
+.service-card .btn {
+  border-radius: 0;
+  padding: 12px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #0dcaf0, #0aa2c0);
+  border: none;
+}
+ 
+.service-card .btn:hover {
+  background: linear-gradient(135deg, #0aa2c0, #0891b2);
+}
+ 
+/* ===============================
+   MAID LIST (MODAL)
+================================ */
+.modal-content {
+  border-radius: 16px;
+}
+ 
+.modal-header {
+  border-bottom: 1px solid #eaeaea;
+}
+ 
+.modal-title {
+  font-weight: 600;
+}
+ 
+/* Maid card */
+.modal-body .border {
+  border-radius: 12px !important;
+  background: #ffffff;
+  transition: box-shadow 0.2s ease;
+}
+ 
+.modal-body .border:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+ 
+/* Maid image */
+.maid-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #0dcaf0;
+  background-color: #fff;
+}
+ 
+/* Maid details */
+.modal-body h6 {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+ 
+.modal-body small {
+  color: #555;
+}
+ 
+.modal-body .text-muted {
+  font-size: 0.9rem;
+}
+ 
+/* Select button */
+.modal-body .btn-success {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+ 
+/* ===============================
+   BOOKING DETAILS
+================================ */
+.form-select {
+  border-radius: 10px;
+  padding: 10px;
+}
+ 
+.alert-info {
+  border-radius: 10px;
+  font-weight: 600;
+  background: #e7f8fc;
+  color: #055160;
+}
+ 
+.alert-secondary {
+  border-radius: 10px;
+  background: #f1f3f5;
+  color: #333;
+}
+ 
+/* Confirm button */
+.btn-primary {
+  border-radius: 30px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #0d6efd, #084298);
+  border: none;
+}
+ 
+.btn-primary:hover {
+  background: linear-gradient(135deg, #084298, #052c65);
+}
+ 
+/* ===============================
+   SUCCESS MESSAGE
+================================ */
+.text-success {
+  font-weight: 600;
+}
+ 
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .service-img {
+    height: 220px;
+  }
+ 
+  .modal-dialog {
+    margin: 12px;
+  }
+}
+/* ===============================
+   BOOKING DETAILS UI
+================================ */
+.booking-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+}
+ 
+.booking-box label {
+  font-size: 0.95rem;
+}
+ 
+.booking-box .form-select-lg {
+  padding: 14px;
+  font-size: 1rem;
+  border-radius: 12px;
+}
+ 
+.total-box {
+  background: linear-gradient(135deg, #e7f8fc, #d0f1fa);
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #055160;
+}
+ 
+ 
