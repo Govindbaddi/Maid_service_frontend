@@ -1,11 +1,23 @@
 import React from "react";
 
-const StatCard = ({ title, value, subtitle }) => {
+const StatCard = ({ title, value, subtitle, icon, trend, trendValue, color = "#3b82f6" }) => {
   return (
-    <div style={{ background: "#fff", borderRadius: 8, padding: 16, boxShadow: "0 1px 4px rgba(0,0,0,0.08)", minWidth: 180 }}>
-      <div style={{ fontSize: 12, color: "#6b7280" }}>{title}</div>
-      <div style={{ fontSize: 22, fontWeight: 700, marginTop: 6 }}>{value}</div>
-      {subtitle && <div style={{ fontSize: 12, color: "#9ca3af", marginTop: 6 }}>{subtitle}</div>}
+    <div className="admin-stat-card">
+      <div className="stat-card-header">
+        <div className="stat-icon" style={{ background: `${color}15`, color: color }}>
+          {icon}
+        </div>
+        {trend && (
+          <div className={`stat-trend ${trend}`}>
+            <span>{trendValue}</span>
+          </div>
+        )}
+      </div>
+      <div className="stat-card-content">
+        <div className="stat-title">{title}</div>
+        <div className="stat-value">{value}</div>
+        {subtitle && <div className="stat-subtitle">{subtitle}</div>}
+      </div>
     </div>
   );
 };
