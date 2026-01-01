@@ -1,0 +1,48 @@
+.how-wrapper{
+  background: linear-gradient(135deg, #E0F2FE, #F0F9FF);
+}
+
+.how-header {
+  max-width: 600px;
+  margin-bottom: 60px;
+}
+
+.how-header h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.how-header p {
+  font-size: 20px;
+  color: #475569;
+}
+
+.how-steps {
+  display: flex;
+  align-items: center;
+}
+
+.how-card {
+  width: 220px;
+  height: 110px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Colored borders */
+.blue { border: 3px solid #93C5FD; }
+.green { border: 3px solid #BBF7D0; }
+.pink { border: 3px solid #FBCFE8; }
+.cyan { border: 3px solid #67E8F9; }
+
+.arrow {
+  margin: 0 20px;
+  font-size: 28px;
+  color: #CBD5E1;
+}

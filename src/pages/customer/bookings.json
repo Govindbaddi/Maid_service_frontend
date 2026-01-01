@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "House Cleaning - Weekly",
+    "helper": "Sunita Rao",
+    "date": "05 Jan 2026",
+    "time": "10:00 am - 02:00 pm",
+    "location": "HSR Layout, Bangalore",
+    "price": 1400,
+    "status": "Confirmed",
+    "requests": "Focus on kitchen and bathrooms."
+  },
+  {
+    "id": 2,
+    "title": "Elderly Care - Day Shift",
+    "helper": "Lakshmi Devi",
+    "date": "31 Dec 2025",
+    "time": "08:00 am - 04:00 pm",
+    "location": "Dwarka, New Delhi",
+    "price": 2500,
+    "status": "Pending",
+    "requests": "Medication at 12 PM and 4 PM."
+  },
+  {
+    "id": 3,
+    "title": "Child Care - Evening",
+    "helper": "Anjali Verma",
+    "date": "25 Dec 2025",
+    "time": "04:00 pm - 08:00 pm",
+    "location": "Indiranagar, Bangalore",
+    "price": 1200,
+    "status": "Completed",
+    "requests": "Help with homework and dinner."
+  },
+  {
+    "id": 4,
+    "title": "Cooking Service - Lunch",
+    "helper": "Priya Sharma",
+    "date": "01 Jan 2026",
+    "time": "11:00 am - 02:00 pm",
+    "location": "Koramangala, Bangalore",
+    "price": 1800,
+    "status": "Confirmed",
+    "requests": "Vegetarian meal, no onions or garlic."
+  },
+  {
+    "id": 5,
+    "title": "House Cleaning - Deep Clean",
+    "helper": "Ramesh Kumar",
+    "date": "28 Dec 2025",
+    "time": "09:00 am - 05:00 pm",
+    "location": "Whitefield, Bangalore",
+    "price": 3200,
+    "status": "In Progress",
+    "requests": "Complete deep cleaning including windows."
+  },
+  {
+    "id": 6,
+    "title": "Pet Care - Daily Walk",
+    "helper": "Suresh Nair",
+    "date": "30 Dec 2025",
+    "time": "06:00 pm - 07:00 pm",
+    "location": "JP Nagar, Bangalore",
+    "price": 500,
+    "status": "Cancelled",
+    "requests": "Walk the dog for 1 hour."
+  }
+]
