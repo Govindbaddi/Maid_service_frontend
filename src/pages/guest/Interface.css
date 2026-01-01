@@ -1,0 +1,174 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 120px;
+  background-color: white;
+  min-height: 64px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Logo + Name */
+.logoname {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar img {
+  width: 60px;
+}
+
+.navbar h2 {
+  color: #203A43;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  font-size: 28px;
+}
+
+/* Navigation Links */
+.links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.links li {
+  position: relative;
+}
+
+.links li a {
+  text-decoration: none;
+  color: #0F172A;
+  font-weight: 500;
+  font-size: 18px;
+  position: relative;
+}
+
+/* Hover underline animation */
+.links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: #2C5364;
+  transition: width 0.3s ease;
+}
+
+.links li a:hover {
+  color: #2C5364;
+}
+
+.links li a:hover::after {
+  width: 100%;
+}
+
+/* =====================
+   LOGIN DROPDOWN (CLICK)
+===================== */
+.dropdown {
+  position: relative;
+}
+
+.login-link {
+  text-decoration: none;
+  color: #0F172A;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 38px;
+  right: 0;
+  background-color: white;
+  list-style: none;
+  padding: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  min-width: 160px;
+  display: none;
+  z-index: 100;
+}
+
+.dropdown-menu li {
+  padding: 8px 20px;
+}
+
+.dropdown-menu li a {
+  text-decoration: none;
+  color: #0F172A;
+  font-size: 15px;
+}
+
+.dropdown-menu li a:hover {
+  color: #2C5364;
+}
+
+/* Click to open dropdown */
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 120px;
+  background: linear-gradient(135deg, #0F2027, #203A43, #2C5364);
+  color: white;
+  min-height: 80vh;
+}
+
+/* Hero Content */
+.cont {
+  max-width: 600px;
+}
+
+.cont h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.cont p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.cont button {
+  border: none;
+  cursor: pointer;
+  padding: 12px 24px;
+  font-size: 15px;
+  border-radius: 6px;
+  background-color: hsl(191, 91%, 47%);
+  margin-right: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.cont button a {
+  text-decoration: none;
+  color: #0F172A;
+}
+
+.cont button:hover {
+  background-color: #daf0f9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Hero Emoji / Image */
+.img {
+  font-size: 120px;
+}
