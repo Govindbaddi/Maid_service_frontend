@@ -1,0 +1,40 @@
+{
+  "bookings": [
+    {
+      "userName": "Chandu",
+      "service": "House Cleaning",
+      "maidName": "Nivi",
+      "dateTime": "2026-01-01 10:30",
+      "price": 700,
+      "status": "REJECTED",
+      "id": "101"
+    },
+    {
+      "id": "102",
+      "userName": "Chandu",
+      "service": "House Cleaning",
+      "maidName": "Nivi",
+      "dateTime": "2026-01-01 10:30",
+      "price": 700,
+      "status": "APPROVED"
+    },
+    {
+      "id": "103",
+      "userName": "James",
+      "service": "Electrician",
+      "maidName": "James21",
+      "dateTime": "2026-01-02 14:00",
+      "price": 600,
+      "status": "PENDING"
+    },
+    {
+      "id": "104",
+      "userName": "Chandu",
+      "service": "House Cleaning",
+      "maidName": "Nivi",
+      "dateTime": "2026-01-01 10:30",
+      "price": 700,
+      "status": "APPROVED"
+    }
+  ]
+}

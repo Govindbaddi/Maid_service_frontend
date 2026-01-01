@@ -1,7 +1,7 @@
 import axios from "axios";
 
 
-const MAID_API_BASE_URL = "http://localhost:5001/maids";
+const MAID_API_BASE_URL = "http://localhost:5002/maids";
 
 export const listMaid = ()=>{
     return axios.get(MAID_API_BASE_URL)

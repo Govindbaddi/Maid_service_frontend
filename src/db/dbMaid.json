@@ -1,0 +1,24 @@
+{
+  "maids": [
+    {
+      "id": "2",
+      "name": "nivi12",
+      "phone": "1234567890",
+      "pincode": "654321",
+      "charges": 700,
+      "experience": "3 years",
+      "skills": "House Cleaner",
+      "aadhar": "987654321098"
+    },
+    {
+      "id": "3",
+      "name": "james21",
+      "phone": "4567891230",
+      "pincode": "456123",
+      "charges": 600,
+      "experience": "4 years",
+      "skills": "ElectricianS",
+      "aadhar": "456123789456"
+    }
+  ]
+}

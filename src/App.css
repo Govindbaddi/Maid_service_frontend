@@ -57,3 +57,12 @@ ol li.active a {
   color: white;
 }
 
+/* Ensure Bootstrap modals appear above app layout (sidebar/header) */
+.modal,
+.modal-backdrop {
+  z-index: 20000 !important;
+}
+.modal-backdrop {
+  opacity: 0.5 !important;
+}
+

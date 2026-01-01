@@ -7,11 +7,12 @@ import { createMaids, getMaid, updateMaid } from "../../services/MaidServices"
 const CreateMaid = () =>{
 
 const [name,setName] = useState("")
-const [phone,setPhone] = useState("")
+const [mobilenumber,setMobilenumber] = useState("")
 const [pincode,setPincode] = useState("")       
 const [skills,setSkills] = useState("")
 const [charges,setCharges] = useState("")
 const [experience,setExperience] = useState("")
+const [aadhar,setAadhar] = useState("")
 const navigator = useNavigate()
 const {id} = useParams()
 
@@ -20,7 +21,7 @@ const {id} = useParams()
     function saveOrUpdateMaid(e){
         e.preventDefault()
 
-        const maid = {name, phone, pincode, skills, charges, experience}
+        const maid = {name, mobilenumber, pincode, skills, charges, experience,aadhar}
         console.log("submitted",maid)
 
         if(id){
@@ -46,11 +47,12 @@ const {id} = useParams()
         if(id){
             getMaid(id).then((response)=>{
                 setName(response.data.name)
-                setPhone(response.data.phone)
+                setMobilenumber(response.data.mobilenumber)
                 setPincode(response.data.pincode)
                 setSkills(response.data.skills)
                 setCharges(response.data.charges)
                 setExperience(response.data.experience)
+                setAadhar(response.data.aadhar)
             }).catch(error=>{
                 console.error(error)
             })
@@ -93,8 +95,8 @@ const {id} = useParams()
                                     type="tel" 
                                     placeholder="Enter Maid Phone Number"
                                     className="form-control"
-                                    value={phone}
-                                    onChange={(e)=>setPhone(e.target.value)}
+                                    value={mobilenumber}
+                                    onChange={(e)=>setMobilenumber(e.target.value)}
                                     ></input>
                             </div>
                             <div className="form-group mb-3">
@@ -135,6 +137,16 @@ const {id} = useParams()
                                 onChange={(e)=>setExperience(e.target.value)}
                                 className="form-control"
                                 placeholder="Enter maid experience"
+                                ></input>
+                            </div>
+                            <div className="form-group mb-3">
+                                <label className="form-label">Aadhar:</label>
+                                <input
+                                type="text"
+                                value={aadhar}
+                                onChange={(e)=>setAadhar(e.target.value)}
+                                className="form-control"
+                                placeholder="Enter maid Aadhar"
                                 ></input>
                             </div>
                             <div className="form-group mb-3">

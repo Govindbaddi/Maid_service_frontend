@@ -91,7 +91,7 @@ const UserAccounts = () =>{
                                         <td>{user.id}</td>
                                         <td>{user.name}</td>
                                         <td>{user.email}</td>
-                                        <td>{user.phone}</td>
+                                        <td>{user.mobile}</td>
                                         <td>{user.pincode}</td>
                                         <td>
                                             <button className="btn btn-info" style={{marginRight:10}} onClick={()=>updateUser(user.id)}>Edit</button>
