@@ -57,7 +57,7 @@ const HelperDashboard = () => {
             <p className="mt-2 mb-1 fw-semibold">My Bookings</p>
             <button
               className="btn btn-outline-primary btn-sm"
-              onClick={() => navigate("/bookings")}
+              onClick={() => navigate("bookings")}
             >
               View
             </button>
@@ -70,7 +70,7 @@ const HelperDashboard = () => {
             <p className="mt-2 mb-1 fw-semibold">Earnings</p>
             <button
               className="btn btn-outline-success btn-sm"
-              onClick={() => navigate("/earnings")}
+              onClick={() => navigate("earnings")}
             >
               Check
             </button>
@@ -83,7 +83,7 @@ const HelperDashboard = () => {
             <p className="mt-2 mb-1 fw-semibold">My Profile</p>
             <button
               className="btn btn-outline-dark btn-sm"
-              onClick={() => navigate("/profile")}
+              onClick={() => navigate("profile")}
             >
               Edit
             </button>

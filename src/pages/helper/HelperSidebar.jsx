@@ -4,29 +4,31 @@ function HelperSidebar() {
   const navigate = useNavigate();
  
   const handleLogout = () => {
-    navigate("/login"); // or "/"
+    localStorage.removeItem("helperToken");
+    localStorage.removeItem("helperUser");
+    navigate("/");
   };
  
   return (
     <div className="sidebar bg-primary text-white d-flex flex-column p-3">
       <h4 className="text-center mb-4">Helper Dashboard</h4>
  
-      <Link to="/" className="nav-link text-white mb-2">
+      <Link to="dashboard" className="nav-link text-white mb-2">
         <i className="bi bi-speedometer2 me-2"></i>
         Dashboard
       </Link>
  
-      <Link to="/bookings" className="nav-link text-white mb-2">
+      <Link to="bookings" className="nav-link text-white mb-2">
         <i className="bi bi-calendar-check me-2"></i>
         My Bookings
       </Link>
  
-      <Link to="/earnings" className="nav-link text-white mb-2">
+      <Link to="earnings" className="nav-link text-white mb-2">
         <i className="bi bi-currency-rupee me-2"></i>
         Earnings
       </Link>
  
-      <Link to="/profile" className="nav-link text-white mb-3">
+      <Link to="profile" className="nav-link text-white mb-3">
         <i className="bi bi-person-circle me-2"></i>
         Profile
       </Link>

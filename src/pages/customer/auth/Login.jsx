@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { mockLogin } from "../api/mockAuth";
+import { mockLogin } from "../../../services/customer/mockAuth";
 import { useNavigate, Link } from "react-router-dom";
 
 const Login = () => {
@@ -12,7 +12,7 @@ const Login = () => {
     setLoading(true);
     try {
       await mockLogin(form);
-      navigate("/user/dashboard");
+      navigate("/user/services");
     } catch {
       alert("Invalid credentials");
     } finally {

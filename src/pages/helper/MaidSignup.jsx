@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate, Link } from "react-router-dom";
  
 const MaidSignup = () => {
   const [form, setForm] = useState({
@@ -14,6 +15,7 @@ const MaidSignup = () => {
   const [skills, setSkills] = useState([""]);
   const [photo, setPhoto] = useState(null);
   const [errors, setErrors] = useState({});
+  const navigate = useNavigate();
  
   // handle input change
   const handleChange = (e) => {
@@ -68,7 +70,10 @@ const MaidSignup = () => {
     };
  
     console.log("Signup Data:", signupData);
+    // TODO: Implement actual API call
+    localStorage.setItem("helperSignupData", JSON.stringify(signupData));
     alert("Maid account created successfully ✅");
+    navigate("/login/helper");
   };
  
   return (
@@ -234,11 +239,17 @@ const MaidSignup = () => {
               />
             </div>
  
-            <button className="btn btn-success w-100">
+            <button type="submit" className="btn btn-success w-100">
               Create Account
             </button>
- 
+
           </form>
+
+          <div className="card-footer text-center">
+            <p className="mb-0">
+              Already have an account? <Link to="/login/helper">Login</Link>
+            </p>
+          </div>
         </div>
       </div>
     </div>

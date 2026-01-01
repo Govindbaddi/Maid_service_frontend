@@ -15,17 +15,6 @@ const Sidebar = () => {
       <nav className="nav flex-column gap-1">
 
         <NavLink
-          to="/user/dashboard"
-          end
-          className={({ isActive }) =>
-            isActive ? "sidebar-link active" : "sidebar-link"
-          }
-        >
-          <i className="bi bi-speedometer2"></i>
-          <span>Dashboard</span>
-        </NavLink>
-
-        <NavLink
           to="/user/services"
           className={({ isActive }) =>
             isActive ? "sidebar-link active" : "sidebar-link"
