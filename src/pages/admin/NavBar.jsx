@@ -5,6 +5,7 @@ import MaidAccounts from "./MaidAccounts";
 import CreateUser from "./CreateUser";
 import CreateMaid from "./CreateMaid";
 import ServicesBookings from "./ServicesBookings";
+import EditServicesBookings from "./EditServicesBookings";
 
 
 const NavBar = () => {
@@ -47,6 +48,8 @@ const NavBar = () => {
               <Route path="edit-user/:id" element={<CreateUser/>}/>
               <Route path="edit-maid/:id" element={<CreateMaid/>}/>
               <Route path="services-bookings" element={<ServicesBookings/>}/>
+              <Route path="view-booking/:id" element={<EditServicesBookings/>}/>
+              <Route path="edit-booking/:id" element={<EditServicesBookings/>}/>
             </Routes>
           </div>
         </div>

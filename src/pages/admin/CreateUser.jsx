@@ -5,7 +5,7 @@ import { useNavigate, useParams } from "react-router-dom";
 const CreateUser = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
+  const [mobile, setMobile] = useState("");
   const [pincode, setPincode] = useState("");
   const navigator = useNavigate()
   const {id} = useParams()
@@ -15,7 +15,7 @@ const CreateUser = () => {
     
     e.preventDefault();
 
-    const user = {name, email, phone, pincode}
+    const user = {name, email, mobile, pincode}
     console.log("submitted",user)
 
     if(id){
@@ -43,7 +43,7 @@ const CreateUser = () => {
             getUser(id).then((response)=>{
                 setName(response.data.name)
                 setEmail(response.data.email)
-                setPhone(response.data.phone)
+                setMobile(response.data.mobile)
                 setPincode(response.data.pincode)
             }).catch(error=>{
                 console.error(error)
@@ -98,8 +98,8 @@ const CreateUser = () => {
                   type="tel"
                   placeholder="Enter your Phone number"
                   className="form-control"
-                  value={phone}
-                  onChange={(e)=>setPhone(e.target.value)}
+                  value={mobile}
+                  onChange={(e)=>setMobile(e.target.value)}
                 ></input>
               </div>
               <div className="form-group mb-3">

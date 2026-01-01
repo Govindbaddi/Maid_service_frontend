@@ -12,7 +12,6 @@ import LoginSelection from './pages/guest/LoginSelection'
 import CustomerSignup from './pages/customer/auth/Signup'
 import HelperSignup from './pages/helper/MaidSignup'
 
-
 function App() {
   
   return (
