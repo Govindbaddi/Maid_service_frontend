@@ -11,6 +11,7 @@ import {
   CartesianGrid,
   ResponsiveContainer,
 } from "recharts";
+import "./AdminLayout.css";
 
 const formatCurrency = (n) => {
   return "₹" + Number(n).toLocaleString();
@@ -190,3 +191,79 @@ const AdminDashboard = () => {
 };
 
 export default AdminDashboard;
+
+
+// import React, { useMemo } from "react";
+// import StatCard from "./StatCard";
+// import {
+//   LineChart, Line, BarChart, Bar,
+//   XAxis, YAxis, Tooltip, CartesianGrid, ResponsiveContainer
+// } from "recharts";
+
+// const staticUsers = [{ id: "1" }, { id: "2" }, { id: "3" }, { id: "4" }];
+// const staticMaids = [{ id: "1" }, { id: "2" }, { id: "3" }, { id: "4" }, { id: "5" }];
+// const staticBookings = [
+//   { date: "2025-10-01", amount: 1200 },
+//   { date: "2025-11-15", amount: 800 },
+//   { date: "2025-12-10", amount: 4030 },
+// ];
+
+// const AdminDashboard = () => {
+//   const totalUsers = staticUsers.length;
+//   const totalMaids = staticMaids.length;
+//   const totalBookings = staticBookings.length;
+//   const totalRevenue = staticBookings.reduce((s, b) => s + b.amount, 0);
+
+//   const chartData = useMemo(() => [
+//     { name: "Oct", bookings: 2, revenue: 1200 },
+//     { name: "Nov", bookings: 2, revenue: 800 },
+//     { name: "Dec", bookings: 3, revenue: 4030 }
+//   ], []);
+
+//   return (
+//     <>
+//       <h2>Admin Dashboard</h2>
+
+//       <div className="d-flex gap-3 flex-wrap mb-4">
+//         <StatCard title="Total Users" value={totalUsers} />
+//         <StatCard title="Total Maids" value={totalMaids} />
+//         <StatCard title="Total Revenue" value={`₹${totalRevenue}`} />
+//         <StatCard title="Total Bookings" value={totalBookings} />
+//       </div>
+
+//       <div className="row">
+//         <div className="col-md-6 mb-3">
+//           <div className="p-3 bg-white rounded shadow-sm">
+//             <h6>Booking Trend</h6>
+//             <ResponsiveContainer width="100%" height={200}>
+//               <LineChart data={chartData}>
+//                 <CartesianGrid strokeDasharray="3 3" />
+//                 <XAxis dataKey="name" />
+//                 <YAxis />
+//                 <Tooltip />
+//                 <Line dataKey="bookings" stroke="#06b6d4" />
+//               </LineChart>
+//             </ResponsiveContainer>
+//           </div>
+//         </div>
+
+//         <div className="col-md-6 mb-3">
+//           <div className="p-3 bg-white rounded shadow-sm">
+//             <h6>Revenue Trend</h6>
+//             <ResponsiveContainer width="100%" height={200}>
+//               <BarChart data={chartData}>
+//                 <CartesianGrid strokeDasharray="3 3" />
+//                 <XAxis dataKey="name" />
+//                 <YAxis />
+//                 <Tooltip />
+//                 <Bar dataKey="revenue" fill="#10b981" />
+//               </BarChart>
+//             </ResponsiveContainer>
+//           </div>
+//         </div>
+//       </div>
+//     </>
+//   );
+// };
+
+// export default AdminDashboard;

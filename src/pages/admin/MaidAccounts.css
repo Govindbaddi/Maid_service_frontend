@@ -1,0 +1,79 @@
+
+/* Header container above the table (no card) */
+.maid-header-container { background: transparent; padding: 0.5rem 0.75rem; }
+.create-btn { box-shadow: none; border: none; }
+
+/* avatar in name column */
+.avatar-icon { width: 32px; height: 32px; font-size: 1.35rem; }
+.name-col .fw-bold { font-weight: 600; }
+
+/* circular action icon buttons */
+.action-btn { width: 36px; height: 36px; padding: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
+.action-btn svg { width: 18px; height: 18px; }
+
+
+/* Keep table heading with no outside border; table itself keeps its borders */
+.maid-table thead th {
+  background-color: #f7fafc;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Small spacing adjustments */
+.maid-table td, .maid-table th {
+  vertical-align: middle;
+}
+
+/* Make action buttons full width on very small screens */
+@media (max-width: 576px) {
+  .maid-table td .btn {
+    width: 100%;
+  }
+}
+
+/* Custom modal fallback styles */
+.custom-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 30000;
+}
+.custom-modal {
+  width: 680px;
+  max-width: calc(100% - 32px);
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+  overflow: hidden;
+}
+.custom-modal-header { padding: 16px; border-bottom: 1px solid #eee; }
+.custom-modal-body { padding: 16px; max-height: 60vh; overflow: auto; }
+.custom-modal-footer { padding: 12px 16px; border-top: 1px solid #eee; }
+
+/* Make React-Bootstrap modal content fit on screen and scroll body */
+.edit-maid-modal .modal-dialog {
+  max-width: 720px;
+  margin: 1.5rem auto;
+  height: 80vh; /* allow modal to take up to 80% of viewport height */
+}
+.edit-maid-modal .modal-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* prevent content from escaping */
+}
+.edit-maid-modal .modal-body {
+  overflow-y: auto;
+  padding-right: 16px; /* ensure scrollbar doesn't overlap content */
+}
+.edit-maid-modal .modal-footer {
+  flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+  .edit-maid-modal .modal-dialog { max-width: calc(100% - 24px); height: 85vh; }
+}
+

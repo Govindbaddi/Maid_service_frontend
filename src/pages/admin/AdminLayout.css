@@ -1,0 +1,49 @@
+/* ===== ADMIN NAVBAR ===== */
+.admin-nav {
+  background-color: #c4c3c3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+/* ===== NAV LIST ===== */
+.admin-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+/* ===== SIDEBAR ===== */
+.admin-sidebar {
+  background-color: #dad7d7;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.admin-sidebar ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-sidebar ol li a {
+  display: block;
+  padding: 12px 16px;
+  color: black;
+  text-decoration: none;
+}
+
+.admin-sidebar ol li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+/* ===== MAIN CONTENT ===== */
+.admin-content {
+  padding: 20px;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
