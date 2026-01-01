@@ -1,0 +1,57 @@
+.dashboard-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.icon-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(13, 110, 253, 0.1);
+  color: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+/* 🌙 DARK MODE */
+body.dark-mode .dashboard-card {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark-mode .icon-circle {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.dashboard-card {
+  background-color: #ffffff;
+}
+
+.dashboard-card-title {
+  color: #374151; /* dark gray */
+  font-weight: 500;
+}
+
+.dashboard-card-value {
+  color: #111827;
+}
+body.dark-mode .dashboard-card {
+  background-color: #1f2933;
+}
+
+body.dark-mode .dashboard-card-title {
+  color: #e5e7eb; /* light text */
+}
+
+body.dark-mode .dashboard-card-value {
+  color: #ffffff;
+}

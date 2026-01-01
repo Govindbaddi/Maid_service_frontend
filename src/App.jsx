@@ -1,24 +1,34 @@
-import React from 'react';
-import './index.css';
-import Header from './components/Header';
-import Interface from './pages/guest/Interface';
-import Servicess from './pages/guest/Servicess';
-import Whyus from './pages/guest/Whyus';
-import HowItWorks from './pages/guest/HowItWorks';
-import Footerr from './pages/guest/Footerr';
-import Aboutus from './pages/guest/Aboutus';
+import { useState } from 'react'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 
-const App = () => {
+import './App.css'
+import Sidebar from './pages/customer/Sidebar'
+import UserLayout from './pages/customer/UserLayout'
+import Dashboard from './pages/customer/Dashboard'
+import MyBookings from './pages/customer/MyBookings'
+import Services from './pages/customer/Services'
+import Profile from './pages/customer/Profile'
+
+
+function App() {
+  
   return (
-    <>
-      <Interface/>
-      <Servicess/>
-      <Whyus/>
-      <HowItWorks/>
-      <Aboutus/>
-      <Footerr/>
-      </>
-  );
-};
+    <Router>
+      <Routes>
+        <Route path="/" element={<Navigate to="/user/dashboard" replace />} />
+        <Route path="/user/*" element={<UserLayout />} />
+        <Route path="*" element={<Navigate to="/user/dashboard" replace />} />
+      </Routes>
+    </Router>
+  )
+}
 
 export default App
+
+// import Home from "./pages/Home";
+ 
+// function App() {
+//   return <Home />;
+// }
+ 
+// export default App;
