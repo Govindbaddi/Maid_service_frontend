@@ -1,13 +1,11 @@
 import Navbar from "./Navbar";
 import Sidebar from "./Sidebar";
-import Dashboard from "./Dashboard";
 import MyBookings from "./MyBookings";
 import Services from "./Services";
 import Profile from "./Profile";
 import Payments from "./Payments";
 
 import { Outlet, Routes, Route } from "react-router-dom";
-import UserDashboard from "./UserDashboard";
 
 
 const UserLayout = () => {
@@ -30,7 +28,6 @@ const UserLayout = () => {
           style={{ backgroundColor: "#f8f9fa" }}
         >
           <Routes>
-            <Route path="dashboard" element={<UserDashboard></UserDashboard>} />
             <Route path="bookings" element={<MyBookings />} />
             <Route path="services" element={<Services />} />
             <Route path="payments" element={<Payments />} />

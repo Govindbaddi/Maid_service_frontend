@@ -1,14 +1,19 @@
 import { useState } from "react";
+import { useNavigate, Link } from "react-router-dom";
  
 const MaidLogin = () => {
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
+  const navigate = useNavigate();
  
   const handleLogin = (e) => {
     e.preventDefault();
  
-    console.log("Login Data:", { phone, password });
-    alert("Login Successful 🎉");
+    // TODO: Implement helper authentication
+    // Mock login for now
+    localStorage.setItem("helperToken", "mock-helper-token");
+    localStorage.setItem("helperUser", JSON.stringify({ phone, role: "helper" }));
+    navigate("/helper/dashboard");
   };
  
   return (
@@ -54,7 +59,9 @@ const MaidLogin = () => {
           </div>
  
           <div className="card-footer text-center">
-            New user? <a href="/signup">Create account</a>
+            <p className="mb-0">
+              New user? <Link to="/signup/helper">Create account</Link>
+            </p>
           </div>
         </div>
       </div>

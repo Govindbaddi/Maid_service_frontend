@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { getDashboardData } from "../../services/customer/dashboard";
 import SkeletonCard from "./SkeletonCard";
 import DashboardCard from "./DashboardCard";
-import BookingsChart from "./BookingsChart";
 import Wallet from "./Wallet_new";
 import Notifications from "./Notifications";
 
@@ -128,8 +127,71 @@ const UserDashboard = () => {
             <div className="col-md-8 mb-3 mb-md-0">
               <div className="card shadow-sm h-100">
                 <div className="card-body">
-                  <h5 className="mb-3">Spending Analytics</h5>
-                  <BookingsChart />
+                  <h5 className="mb-4">About My Application</h5>
+                  <div className="row g-4">
+                    <div className="col-md-6">
+                      <div className="d-flex align-items-start mb-3">
+                        <i className="bi bi-house-check fs-3 text-primary me-3"></i>
+                        <div>
+                          <h6 className="fw-semibold mb-1">Home Services</h6>
+                          <p className="text-muted small mb-0">
+                            Book professional cleaning, cooking, pet care, and more services for your home.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="col-md-6">
+                      <div className="d-flex align-items-start mb-3">
+                        <i className="bi bi-calendar-check fs-3 text-success me-3"></i>
+                        <div>
+                          <h6 className="fw-semibold mb-1">Easy Booking</h6>
+                          <p className="text-muted small mb-0">
+                            Schedule services at your convenience. Track all your bookings in one place.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="col-md-6">
+                      <div className="d-flex align-items-start mb-3">
+                        <i className="bi bi-shield-check fs-3 text-info me-3"></i>
+                        <div>
+                          <h6 className="fw-semibold mb-1">Verified Helpers</h6>
+                          <p className="text-muted small mb-0">
+                            All service providers are verified and background-checked for your safety.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="col-md-6">
+                      <div className="d-flex align-items-start mb-3">
+                        <i className="bi bi-wallet2 fs-3 text-warning me-3"></i>
+                        <div>
+                          <h6 className="fw-semibold mb-1">Secure Payments</h6>
+                          <p className="text-muted small mb-0">
+                            Pay securely through multiple payment options. Manage your wallet balance easily.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div className="mt-4 pt-3 border-top">
+                    <div className="d-flex align-items-center justify-content-between">
+                      <div>
+                        <h6 className="fw-semibold mb-1">Need Help?</h6>
+                        <p className="text-muted small mb-0">
+                          Contact our support team for any assistance
+                        </p>
+                      </div>
+                      <a href="tel:+911234567890" className="btn btn-outline-primary btn-sm">
+                        <i className="bi bi-telephone me-2"></i>
+                        Call Support
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

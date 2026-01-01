@@ -16,9 +16,9 @@ const Footerr = () => {
         <div className="footer-section">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="#services">Services</a></li>
+            <li><a href="#Servicess">Services</a></li>
             <li><a href="#how">How It Works</a></li>
-            <li><a href="#about">About Us</a></li>
+            <li><a href="#aboutt">About Us</a></li>
           </ul>
         </div>
         <div  className="map">

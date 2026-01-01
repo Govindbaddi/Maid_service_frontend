@@ -1,48 +1,201 @@
-.how-wrapper{
-  background: linear-gradient(135deg, #E0F2FE, #F0F9FF);
+.how-wrapper {
+  background: linear-gradient(135deg, #E0F2FE 0%, #F0F9FF 100%);
+  padding: 100px 120px;
+  position: relative;
+  overflow: hidden;
+}
+
+.how-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(79, 195, 247, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
 }
 
 .how-header {
-  max-width: 600px;
-  margin-bottom: 60px;
+  max-width: 700px;
+  margin: 0 auto 80px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
 }
 
 .how-header h2 {
-  font-size: 34px;
-  margin-bottom: 15px;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #0F172A;
+  letter-spacing: -0.5px;
+}
+
+.how-header h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #4fc3f7, #29b6f6);
+  margin: 20px auto 0;
+  border-radius: 2px;
 }
 
 .how-header p {
-  font-size: 20px;
-  color: #475569;
+  font-size: 18px;
+  color: #64748b;
+  line-height: 1.7;
+  margin-top: 20px;
 }
 
 .how-steps {
   display: flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .how-card {
-  width: 220px;
-  height: 110px;
+  width: 240px;
+  height: 160px;
   background: white;
-  border-radius: 12px;
+  border-radius: 20px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  font-weight: 600;
-  font-size: 16px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #0F172A;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: visible;
+  padding: 20px;
 }
 
-/* Colored borders */
-.blue { border: 3px solid #93C5FD; }
-.green { border: 3px solid #BBF7D0; }
-.pink { border: 3px solid #FBCFE8; }
-.cyan { border: 3px solid #67E8F9; }
+.step-number {
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  width: 35px;
+  height: 35px;
+  background: linear-gradient(135deg, #4fc3f7, #29b6f6);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 4px 15px rgba(79, 195, 247, 0.4);
+  border: 3px solid white;
+}
+
+.how-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 20px;
+}
+
+.how-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Colored borders and backgrounds */
+.blue { 
+  border: 3px solid #93C5FD;
+  background: linear-gradient(135deg, #ffffff 0%, #EFF6FF 100%);
+}
+
+.blue:hover::before {
+  background: linear-gradient(135deg, rgba(147, 197, 253, 0.1), rgba(239, 246, 255, 0.3));
+  opacity: 1;
+}
+
+.green { 
+  border: 3px solid #86EFAC;
+  background: linear-gradient(135deg, #ffffff 0%, #F0FDF4 100%);
+}
+
+.green:hover::before {
+  background: linear-gradient(135deg, rgba(134, 239, 172, 0.1), rgba(240, 253, 244, 0.3));
+  opacity: 1;
+}
+
+.pink { 
+  border: 3px solid #F9A8D4;
+  background: linear-gradient(135deg, #ffffff 0%, #FDF2F8 100%);
+}
+
+.pink:hover::before {
+  background: linear-gradient(135deg, rgba(249, 168, 212, 0.1), rgba(253, 242, 248, 0.3));
+  opacity: 1;
+}
+
+.cyan { 
+  border: 3px solid #67E8F9;
+  background: linear-gradient(135deg, #ffffff 0%, #ECFEFF 100%);
+}
+
+.cyan:hover::before {
+  background: linear-gradient(135deg, rgba(103, 232, 249, 0.1), rgba(236, 254, 255, 0.3));
+  opacity: 1;
+}
 
 .arrow {
-  margin: 0 20px;
-  font-size: 28px;
+  margin: 0 15px;
+  font-size: 32px;
   color: #CBD5E1;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+}
+
+.arrow:hover {
+  transform: translateX(5px);
+  color: #4fc3f7;
+}
+
+@media (max-width: 1024px) {
+  .how-steps {
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+    margin: 10px 0;
+  }
+
+  .arrow:hover {
+    transform: rotate(90deg) translateY(5px);
+  }
+}
+
+@media (max-width: 768px) {
+  .how-wrapper {
+    padding: 60px 20px;
+  }
+
+  .how-header h2 {
+    font-size: 32px;
+  }
+
+  .how-card {
+    width: 100%;
+    max-width: 300px;
+  }
 }
