@@ -58,11 +58,12 @@ ol li.active a {
 }
 
 /* Ensure Bootstrap modals appear above app layout (sidebar/header) */
-.modal,
-.modal-backdrop {
-  z-index: 20000 !important;
+/* Put modal above backdrop so content remains visible */
+.modal {
+  z-index: 20010 !important;
 }
 .modal-backdrop {
+  z-index: 20000 !important;
   opacity: 0.5 !important;
 }
 
