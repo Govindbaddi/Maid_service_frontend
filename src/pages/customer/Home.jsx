@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import Navbar from "../components/Navbar";
+import { useNavigate } from "react-router-dom";
 import bookingsData from "../data/bookings.json";
  
 const statusColors = {
@@ -12,6 +13,7 @@ const statusColors = {
  
 const Home = () => {
   const [bookings, setBookings] = useState([]);
+  const navigate = useNavigate();
  
   useEffect(() => {
     setBookings(bookingsData);
@@ -29,7 +31,7 @@ const Home = () => {
             </p>
           </div>
           <div className="col-12 col-md-4 text-md-end">
-            <button className="btn btn-success  w-md-auto">
+            <button className="btn btn-success  w-md-auto" onClick={() => navigate('/user/services')}>
               <i className="bi bi-plus-lg me-2"></i>New Booking
             </button>
           </div>

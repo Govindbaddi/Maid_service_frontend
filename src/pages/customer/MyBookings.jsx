@@ -4,14 +4,15 @@
 //   return <div>My Bookings</div>;
 // }
 
-import Navbar from "./Navbar";
 import FilterBar from "./FilterBar";
 import BookingCard from "./BookingCard";
 import bookingsData from "./bookings.json";
 import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
  
 const MyBookings = () => {
   const [bookings, setBookings] = useState([]);
+  const navigate = useNavigate();
  
   useEffect(() => {
     setBookings(bookingsData);
@@ -19,8 +20,6 @@ const MyBookings = () => {
  
   return (
     <>
-      <Navbar />
- 
       <div className="container my-5">
         <div className="d-flex justify-content-between align-items-center mb-4">
           <div>
@@ -29,7 +28,7 @@ const MyBookings = () => {
               Manage and track all your service bookings
             </p>
           </div>
-          <button className="btn btn-success">
+          <button className="btn btn-success" onClick={() => navigate('/user/services')}>
             <i className="bi bi-plus-lg me-2"></i>New Booking
           </button>
         </div>

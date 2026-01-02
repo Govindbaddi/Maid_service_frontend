@@ -8,7 +8,9 @@
       "charges": 700,
       "experience": "3 years",
       "skills": "House Cleaner",
-      "aadhar": "987654321098"
+      "aadhar": "987654321098",
+      "status": "pending",
+      "mobilenumber": "9876543456"
     },
     {
       "id": "3",
@@ -18,7 +20,9 @@
       "charges": 600,
       "experience": "4 years",
       "skills": "ElectricianS",
-      "aadhar": "456123789456"
+      "aadhar": "456123789456",
+      "status": "pending",
+      "mobilenumber": "9876545678"
     }
   ]
 }

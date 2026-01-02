@@ -9,6 +9,34 @@ const Payments = () => {
   const { amount = 0, serviceName = "Service Booking" } = state || {};
  
   const [paymentStatus, setPaymentStatus] = useState(null); // null | success | failed
+  const [transactions] = useState([
+    {
+      transactionId: "TXN123456789",
+      paymentMethod: "UPI",
+      paymentStatus: "FAILED",
+      paidAmount: 1500.0,
+      paidAt: "2026-01-01T14:30:00",
+      userId: 2,
+      bookingId: 1,
+    },
+    {
+      transactionId: "TXN987654321",
+      paymentMethod: "Card",
+      paymentStatus: "SUCCESS",
+      paidAmount: 3200.0,
+      paidAt: "2025-12-28T09:15:00",
+      userId: 2,
+      bookingId: 3,
+    },
+  ]);
+
+  const formatDate = (iso) => {
+    try {
+      return new Date(iso).toLocaleString();
+    } catch (e) {
+      return iso;
+    }
+  };
  
   /* ================= Load Razorpay ================= */
   useEffect(() => {
@@ -126,6 +154,46 @@ const Payments = () => {
             </button>
           </div>
         )}
+      </div>
+      {/* ================= TRANSACTION HISTORY ================= */}
+      <div className="container my-4">
+        <div className="card shadow-sm p-3">
+          <h5 className="mb-3">Transaction History</h5>
+          {transactions && transactions.length > 0 ? (
+            <div className="table-responsive">
+              <table className="table table-sm align-middle mb-0">
+                <thead className="table-light">
+                  <tr>
+                    <th>Transaction ID</th>
+                    <th>Method</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Booking</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {transactions.map((t) => (
+                    <tr key={t.transactionId}>
+                      <td className="text-monospace">{t.transactionId}</td>
+                      <td>{t.paymentMethod}</td>
+                      <td>₹ {t.paidAmount}</td>
+                      <td>
+                        <span className={`badge bg-${
+                          t.paymentStatus === "SUCCESS" ? "success" : t.paymentStatus === "FAILED" ? "danger" : "warning"
+                        }`}>{t.paymentStatus}</span>
+                      </td>
+                      <td>{formatDate(t.paidAt)}</td>
+                      <td>{t.bookingId}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : (
+            <p className="text-muted mb-0">No transactions yet.</p>
+          )}
+        </div>
       </div>
     </div>
   );
